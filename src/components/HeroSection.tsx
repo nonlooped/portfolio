@@ -141,7 +141,7 @@ export default function HeroSection() {
             </a>
           </ShineBorder>
           <a
-            href="mailto:cored.developments@gmail.com"
+            href="mailto:hi@nonlooped.xyz"
             className="focus-ring btn-secondary"
           >
             Email me

@@ -80,7 +80,7 @@ export default function Navbar() {
             onClick={() => setActiveSection("home")}
           >
             <span className="text-display text-lg font-black tracking-tight text-foreground">
-              Looped<span className="text-primary">.</span>
+              NonLooped<span className="text-primary">.</span>
             </span>
           </a>
 

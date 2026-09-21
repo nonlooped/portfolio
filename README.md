@@ -1,10 +1,10 @@
 # My Portfolio
 
-Personal portfolio for [Looped](https://looped.is-a.dev/) — full-stack developer and digital artist. Built with Next.js and Tailwind CSS.
+Personal portfolio for [NonLooped](https://nonlooped.xyz/) — full-stack developer and digital artist. Built with Next.js and Tailwind CSS.
 
 ## Live Demo
 
-<https://looped.is-a.dev/>
+<https://nonlooped.xyz/>
 
 ## Tech Stack
 
@@ -49,7 +49,7 @@ Open <http://localhost:3000> in your browser.
 
 | Variable | Description |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical site URL (defaults to `https://looped.is-a.dev`) |
+| `NEXT_PUBLIC_SITE_URL` | Canonical site URL (defaults to `https://nonlooped.xyz`) |
 
 ## Build & Deploy
 

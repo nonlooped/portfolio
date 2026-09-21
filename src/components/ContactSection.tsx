@@ -4,7 +4,7 @@ import { FaGithub } from "react-icons/fa";
 import { SiX } from "react-icons/si";
 import { CopyButton } from "@/components/CopyButton";
 
-const EMAIL = "cored.developments@gmail.com";
+const EMAIL = "hi@nonlooped.xyz";
 const DISCORD = "@nonlooped";
 
 const socials = [

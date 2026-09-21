@@ -1,14 +1,14 @@
 export const siteConfig = {
-  name: "Looped",
-  title: "Looped | Full-Stack Developer & Digital Artist",
-  shortTitle: "Looped",
+  name: "NonLooped",
+  title: "NonLooped | Full-Stack Developer & Digital Artist",
+  shortTitle: "NonLooped",
   description:
     "Full-stack developer and digital artist. Roblox worlds to live web apps — 50M+ game visits, 200+ clients, 8 years shipping TypeScript products end to end.",
   url:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-    "https://looped.is-a.dev",
+    "https://nonlooped.xyz",
   locale: "en_US",
-  email: "cored.developments@gmail.com",
+  email: "hi@nonlooped.xyz",
   twitter: {
     handle: "@nonlooped",
     url: "https://x.com/nonlooped",
