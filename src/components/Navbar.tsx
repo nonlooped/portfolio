@@ -40,7 +40,8 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10);
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     const observer = new IntersectionObserver(handleIntersection, {
       threshold: [0, 0.15, 0.3, 0.5, 0.75],
@@ -69,11 +70,15 @@ export default function Navbar() {
         aria-label="Main navigation"
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b ${
           scrolled
-            ? "bg-background/90 border-border-theme"
+            ? "bg-background/75 backdrop-blur-md backdrop-saturate-150 border-border-theme/70 shadow-[0_1px_0_0_oklch(0.54_0.25_22/0.06),0_8px_24px_-18px_oklch(0_0_0/0.35)]"
             : "bg-transparent border-transparent"
         }`}
       >
-        <div className="section-wrap px-6 py-4 flex justify-between items-center">
+        <div
+          className={`section-wrap px-6 flex justify-between items-center transition-[padding] duration-300 ${
+            scrolled ? "py-2.5" : "py-4"
+          }`}
+        >
           <a
             href="#home"
             className="focus-ring flex items-center rounded-md"
@@ -175,7 +180,7 @@ export default function Navbar() {
               animate={{ height: "auto", opacity: 1 }}
               exit={prefersReducedMotion ? undefined : { height: 0, opacity: 0 }}
               transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-              className="md:hidden overflow-hidden bg-background border-t border-border-theme"
+              className="md:hidden overflow-hidden bg-background/95 backdrop-blur-md border-t border-border-theme"
             >
               <div className="px-6 py-4">
                 <ul className="flex flex-col gap-1">
@@ -198,6 +203,7 @@ export default function Navbar() {
                 <div className="mt-6 pt-4 border-t border-border-theme flex gap-6 text-sm">
                   <Link
                     target="_blank"
+                    rel="noopener noreferrer"
                     href="https://github.com/nonlooped"
                     className="focus-ring text-muted-foreground hover:text-primary transition-colors font-medium min-h-11 inline-flex items-center"
                   >

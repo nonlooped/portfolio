@@ -1,5 +1,8 @@
-import projects from "@/data/projects.json";
+import projectsData from "@/data/projects.json";
 import { siteConfig } from "@/lib/site";
+import type { Project } from "@/types/project";
+
+const projects = projectsData as Project[];
 
 export function buildSiteJsonLd() {
   const { url, name, description, jobTitle, email, knowsAbout } = siteConfig;
@@ -52,7 +55,8 @@ export function buildSiteJsonLd() {
             "@type": "SoftwareApplication",
             name: project.name,
             description: project.description,
-            url: project.github,
+            url: project.website ?? project.github,
+            codeRepository: project.github,
             applicationCategory: "DeveloperApplication",
             author: { "@id": `${url}/#person` },
           },

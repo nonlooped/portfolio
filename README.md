@@ -1,8 +1,8 @@
-# My Portfolio
+# NonLooped Portfolio
 
-Personal portfolio for [NonLooped](https://nonlooped.xyz/) — full-stack developer and digital artist. Built with Next.js and Tailwind CSS.
+Personal portfolio for [NonLooped](https://nonlooped.xyz/), a full-stack developer and digital artist building desktop apps, agentic workspaces, developer tools, web apps, and Roblox worlds. Built with Next.js and Tailwind CSS.
 
-## Live Demo
+## Live Site
 
 <https://nonlooped.xyz/>
 
@@ -16,21 +16,21 @@ Personal portfolio for [NonLooped](https://nonlooped.xyz/) — full-stack develo
 
 ## Features
 
-- Hero with experience stats, scroll parallax, and animated tech marquee
-- Featured projects gallery loaded from `src/data/projects.json`
+- Hero with retained brand positioning, experience highlights, scroll parallax, and animated tech marquee
+- Featured public flagships (Cerium, NativePi, Roblox Suite, Shardwire) and supporting open-source builds driven by `src/data/projects.json`
 - Contact section with copy-to-clipboard email and Discord, plus social links
 - Sticky navbar with section-aware active state and theme toggle
 - Scroll progress indicator
-- SEO: sitemap, robots.txt, Open Graph image, web manifest, and JSON-LD
+- SEO: sitemap, `robots.txt`, Open Graph image, web manifest, and JSON-LD structured data
 
 ## Project Structure
 
 ```
 src/
-├── app/              # Routes, metadata, and global styles
+├── app/              # Routes, metadata, OG image, and global styles
 ├── components/       # Page sections and UI primitives
-├── data/             # Projects and tech stack content
-├── lib/              # Site config and shared utilities
+├── data/             # Public projects and tech stack content
+├── lib/              # Site config, JSON-LD, and shared utilities
 └── types/            # TypeScript definitions
 ```
 

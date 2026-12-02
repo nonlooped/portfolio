@@ -3,7 +3,7 @@ export const siteConfig = {
   title: "NonLooped | Full-Stack Developer & Digital Artist",
   shortTitle: "NonLooped",
   description:
-    "Full-stack developer and digital artist. Roblox worlds to live web apps — 50M+ game visits, 200+ clients, 8 years shipping TypeScript products end to end.",
+    "Full-stack developer and digital artist building desktop apps, agentic workspaces, developer tools, web apps, and Roblox worlds. 50M+ game visits, 200+ clients, 8+ years shipping end to end.",
   url:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
     "https://nonlooped.xyz",
@@ -21,12 +21,19 @@ export const siteConfig = {
   jobTitle: "Full-Stack Developer & Digital Artist",
   knowsAbout: [
     "TypeScript",
-    "Next.js",
     "React",
+    "Next.js",
+    "Electron",
     "Node.js",
+    "Bun",
+    "Rust",
+    "Python",
+    "Luau",
+    "Agentic systems",
+    "Desktop applications",
+    "Developer tools",
     "Roblox development",
     "UI engineering",
-    "Full-stack web development",
   ],
 } as const;
 

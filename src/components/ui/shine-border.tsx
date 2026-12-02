@@ -33,7 +33,7 @@ export function ShineBorder({
           aria-hidden
         />
       )}
-      <div className="relative rounded-[inherit]">{children}</div>
+      <div className="relative flex w-full rounded-[inherit]">{children}</div>
     </div>
   );
 }

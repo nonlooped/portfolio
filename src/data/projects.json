@@ -1,72 +1,70 @@
 [
   {
-    "slug": "bladeforge",
-    "name": "BladeForge",
-    "description": "Browser idle game with procedural gear, rarity tiers, and live balance from player metrics.",
-    "github": "https://github.com/nonlooped/bladeforge",
+    "slug": "cerium",
+    "name": "Cerium",
+    "category": "Agentic Workspace",
+    "description": "Open-source Agentic Development Environment for running Claude Code, Codex, Cursor, OpenCode, Copilot, and Devin together in one thread, with cross-lab diff review, failover, interactive HTML artifacts, and mobile remote control.",
+    "github": "https://github.com/CeriumHQ/cerium",
+    "website": "https://cerium.nonlooped.xyz",
+    "stack": ["TypeScript", "Electron", "React", "MCP", "Effect"],
     "featured": true
   },
   {
-    "slug": "contextlevy",
-    "name": "ContextLevy",
-    "description": "Repo linter for agent-heavy teams: flags context bloat and noisy diffs before review.",
-    "github": "https://github.com/nonlooped/contextlevy",
+    "slug": "nativepi",
+    "name": "NativePi",
+    "category": "Desktop App",
+    "description": "Free, open-source cross-platform desktop app for the Pi coding agent on Windows, macOS, and Linux. Projects, streamed tool activity, inline diffs, HTML artifacts, and graphical extensions over your existing Pi sessions.",
+    "github": "https://github.com/nonlooped/nativepi",
+    "website": "https://nativepi.nonlooped.xyz/",
+    "stack": ["TypeScript", "Electron", "React", "Bun"],
     "featured": true
   },
   {
-    "slug": "cuekiyo",
-    "name": "CueKiyo",
-    "description": "Local-first studio for anime OP/ED compilations through ffmpeg pipelines.",
-    "github": "https://github.com/nonlooped/cuekiyo",
+    "slug": "roblox-suite",
+    "name": "Roblox Suite",
+    "category": "Agent Skills",
+    "description": "Roblox Luau skill set for AI agents and developers covering current engine APIs, server authority, DataStores, and Studio workflows, backed by official docs and paired evals.",
+    "github": "https://github.com/nonlooped/roblox-suite",
+    "website": "https://roblox.nonlooped.xyz/",
+    "stack": ["Luau", "Roblox", "Agent Skills"],
     "featured": true
   },
   {
     "slug": "shardwire",
     "name": "Shardwire",
-    "description": "Realtime bridge between Discord bots, backends, and admin dashboards over a typed command bus.",
+    "category": "Realtime Bridge",
+    "description": "Typed WebSocket bridge that keeps the Discord gateway separate from backend services and web dashboards over a typed command bus, without exposing bot tokens.",
     "github": "https://github.com/nonlooped/shardwire",
+    "website": "https://shardwire.js.org",
+    "stack": ["TypeScript", "Node.js", "WebSockets", "Discord.js"],
     "featured": true
   },
   {
-    "slug": "smallcode",
-    "name": "SmallCode",
-    "description": "Coding agent tuned for small LLMs: 87% on a 4B-active benchmark without a heavyweight stack.",
-    "github": "https://github.com/nonlooped/smallcode",
+    "slug": "forgeloop",
+    "name": "ForgeLoop",
+    "category": "Developer CLI",
+    "description": "Discord bot scaffolder and CLI for discord.js with TypeScript and JavaScript starters, command and event generators, and project health checks.",
+    "github": "https://github.com/nonlooped/forgeloop",
+    "website": "https://forgeloop.nonlooped.xyz/",
+    "stack": ["TypeScript", "Node.js", "CLI", "Discord.js"],
     "featured": false
   },
   {
     "slug": "skyblock-ts",
     "name": "skyblock-ts",
-    "description": "Typed Node SDK for Hypixel SkyBlock auctions and profile lookups.",
+    "category": "Typed SDK",
+    "description": "Typed TypeScript monorepo for the Hypixel SkyBlock API, with strict response types in core plus caching and lookup utilities in toolkit.",
     "github": "https://github.com/nonlooped/skyblockts",
+    "stack": ["TypeScript", "Node.js", "ESM"],
     "featured": false
   },
   {
-    "slug": "forgeloop",
-    "name": "ForgeLoop",
-    "description": "Discord bot scaffolder with TS/JS starters and health checks.",
-    "github": "https://github.com/nonlooped/forgeloop",
-    "featured": false
-  },
-  {
-    "slug": "taplytics",
-    "name": "Taplytics",
-    "description": "Typing test with session history and charted WPM analytics.",
-    "github": "https://github.com/nonlooped/taplytics",
-    "featured": false
-  },
-  {
-    "slug": "animelens",
-    "name": "AnimeLens",
-    "description": "Discord bot for anime and manga lookup with server persistence.",
-    "github": "https://github.com/nonlooped/animelens",
-    "featured": false
-  },
-  {
-    "slug": "social-app",
-    "name": "Social App",
-    "description": "Full-stack social feed with auth, posts, and comments.",
-    "github": "https://github.com/nonlooped/social-app",
+    "slug": "anime-op-ed-dataset",
+    "name": "Anime OP/ED Dataset",
+    "category": "Open Dataset",
+    "description": "Structured JSON dataset of 1,000+ anime openings and endings combining AnimeThemes, MyAnimeList rankings, artist credits, and YouTube metadata.",
+    "github": "https://github.com/nonlooped/anime-op-ed-dataset",
+    "stack": ["JSON", "Dataset"],
     "featured": false
   }
 ]

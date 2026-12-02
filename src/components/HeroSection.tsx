@@ -23,7 +23,7 @@ const stats = [
     source: "Freelance · direct",
   },
   {
-    value: "8 yrs",
+    value: "8+ yrs",
     label: "In the craft",
     source: "Since 2018",
   },
@@ -102,7 +102,7 @@ export default function HeroSection() {
 
       <motion.div
         style={prefersReducedMotion ? undefined : { y: contentY }}
-        className="relative z-10 section-wrap flex flex-col items-center justify-center flex-1 w-full pt-[5.5rem] pb-8 gap-8 md:gap-10"
+        className="relative z-10 section-wrap flex flex-col items-center justify-center flex-1 w-full pt-28 pb-12 gap-8 md:pt-32 md:pb-16 md:gap-10"
       >
         <h1
           id="hero-heading"
@@ -119,8 +119,8 @@ export default function HeroSection() {
           </span>
         </h1>
 
-        <p className="text-base md:text-lg text-muted-foreground max-w-xl text-prose leading-relaxed -mt-2">
-          Full-stack builds from Roblox worlds to live web apps. I ship the
+        <p className="text-base md:text-lg text-muted-foreground max-w-xl text-prose leading-relaxed -mt-1 md:-mt-2">
+          Desktop apps, agentic tools, web apps, and Roblox worlds. I ship the
           whole thing.
         </p>
 
@@ -130,13 +130,13 @@ export default function HeroSection() {
           ))}
         </ul>
 
-        <div className="w-full max-w-5xl [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)] py-1">
+        <div className="w-full max-w-5xl">
           <TechMarquee />
         </div>
 
-        <div className="flex flex-wrap justify-center gap-4">
+        <div className="flex w-full flex-col items-stretch justify-center gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
           <ShineBorder>
-            <a href="#projects" className="focus-ring btn-primary">
+            <a href="#projects" className="focus-ring btn-primary w-full sm:w-auto">
               View work
             </a>
           </ShineBorder>
